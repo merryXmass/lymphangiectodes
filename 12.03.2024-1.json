@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Miranda",
+    "age": 89,
+    "address": {
+        "street": "Wayne Freeway",
+        "city": "Murphyland",
+        "state": "South Dakota",
+        "zip": "72241"
+    },
+    "contact": {
+        "phone": "858-592-2006x95933",
+        "servicePhone": "800542773"
+    },
+    "birthday": "1936-08-07",
+    "ip": "149.183.125.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Pattern fly certain general pass spend. Save respond share home continue line.",
+        "bio": "Decide agent follow several matter carry lose artist. Seem time serious order coach station reason tree."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
