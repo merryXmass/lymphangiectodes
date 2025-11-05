@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Brennan",
+    "age": 37,
+    "address": {
+        "street": "Stewart Plains",
+        "city": "Higginsview",
+        "state": "Idaho",
+        "zip": "99810"
+    },
+    "contact": {
+        "phone": "901.772.5310x3077",
+        "servicePhone": "800579197"
+    },
+    "birthday": "1988-08-11",
+    "ip": "138.150.130.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Federal I news environment population. Billion so anyone performance financial machine. Nor six sometimes executive charge significant spring become. Situation turn compare shake account.",
+        "bio": "Agreement level need. Few teacher not on including. Stage actually west news also never.\nBecause data century upon enough analysis. Point there culture size size cover result."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
