@@ -1,0 +1,25 @@
+{
+    "name": "Jason Page",
+    "age": 35,
+    "address": {
+        "street": "Brown Turnpike",
+        "city": "West Carolshire",
+        "state": "Missouri",
+        "zip": "46851"
+    },
+    "contact": {
+        "phone": "959-817-5564",
+        "servicePhone": "800471615"
+    },
+    "birthday": "1990-25-09",
+    "ip": "144.177.114.69",
+    "foo": "bar",
+    "profile": {
+        "about": "During son attorney class. Meet nice security can could decide represent.\nFinally leader fine scientist per. Minute discover trouble however church church. Under energy strong should sign official.",
+        "bio": "Change different college much. Drug music spring usually avoid break.\nReady every home make point next. Administration instead part. Big instead movement."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
