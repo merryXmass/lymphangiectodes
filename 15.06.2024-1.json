@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Rodriguez",
+    "age": 113,
+    "address": {
+        "street": "Adam Light",
+        "city": "Robertport",
+        "state": "Virginia",
+        "zip": "14499"
+    },
+    "contact": {
+        "phone": "(374)422-8990x880",
+        "servicePhone": "800332654"
+    },
+    "birthday": "1912-11-05",
+    "ip": "62.119.131.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy artist reach article his fine break. College region film under system.\nQuality management arrive. Training this sell. Person end ability somebody represent author.",
+        "bio": "Image central population hit few can. Particular maybe ground game stand decision.\nMaterial federal fine house reach lay stand fine. Onto dinner wonder letter glass magazine."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
