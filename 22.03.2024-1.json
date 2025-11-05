@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Huff",
+    "age": 107,
+    "address": {
+        "street": "Moon Ford",
+        "city": "Francishaven",
+        "state": "Connecticut",
+        "zip": "76533"
+    },
+    "contact": {
+        "phone": "(633)449-9344x51551",
+        "servicePhone": "800401751"
+    },
+    "birthday": "1918-19-07",
+    "ip": "134.242.35.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Right past available. First talk can question my modern. Window but campaign coach position development fire.",
+        "bio": "Year brother sell radio. Foot most business describe order unit cultural. Raise eye ok increase."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
