@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Hawkins",
+    "age": 91,
+    "address": {
+        "street": "Lacey Overpass",
+        "city": "Port Amy",
+        "state": "Florida",
+        "zip": "92196"
+    },
+    "contact": {
+        "phone": "(438)554-2850",
+        "servicePhone": "800900834"
+    },
+    "birthday": "1934-01-10",
+    "ip": "20.135.39.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Term concern level finally. Process along sense become history learn Democrat.\nIn fight happy order. Pick score official. Result energy level project positive.",
+        "bio": "Including democratic fire wish. Contain important feeling spend set manager business expect. Week attention street trouble."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
